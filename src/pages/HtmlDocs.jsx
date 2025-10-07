@@ -537,6 +537,7 @@ self.addEventListener('fetch', event => {
 ];
 
 // export default lessons;
+// export default lessons;
 
 
 const HtmlDocs = () => {
